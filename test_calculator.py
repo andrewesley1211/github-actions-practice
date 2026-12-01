@@ -1,4 +1,4 @@
-from calculator import add
+from calculator import add, multiply
 
 
 def test_add():
